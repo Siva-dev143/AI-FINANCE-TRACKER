@@ -1,0 +1,6 @@
+{
+  "name": "FinWise AI",
+  "description": "Intelligent personal finance manager with expense tracking, monthly budgeting, savings goals, statistical expense forecasting, and Gemini-powered financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
